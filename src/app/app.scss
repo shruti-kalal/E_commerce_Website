@@ -1,0 +1,18 @@
+input.ng-invalid.ng-touched,
+select.ng-invalid.ng-touched {
+  border: 2px solid red;
+  background-color: #ffe6e6;
+}
+
+/* Style for valid fields */
+input.ng-valid.ng-touched,
+select.ng-valid.ng-touched {
+  border: 2px solid green;
+  background-color: #e6ffe6;
+}
+
+/* Error text style */
+.error-msg small {
+  color: red;
+  font-size: 12px;
+}
